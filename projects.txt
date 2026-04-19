@@ -1,0 +1,17 @@
+PROJECT LIST
+
+1. Student Management System
+Description:
+A Java-based application to store and manage student details like name, age, marks, and attendance.
+Features include adding, updating, deleting, and viewing student records.
+
+Technologies Used:
+Java, MySQL
+
+2. Online Quiz System
+Description:
+A web application that allows users to take quizzes online and get instant results.
+Includes multiple-choice questions and automatic score calculation.
+
+Technologies Used:
+HTML, CSS, JavaScript
